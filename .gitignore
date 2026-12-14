@@ -1,0 +1,24 @@
+# Data and output stay local. Respondent-level data is personal data: never commit it.
+data/
+output/
+*.parquet
+*.json.gz
+*.duckdb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.DS_Store
+
+# Local notes (AI coding tools, working state): not public
+AGENTS.md
+project-state.md
+
+# Internal: the design notes and exploratory scripts stay local
+SPEC.md
+scripts/*
+!scripts/update-readme-stats.py

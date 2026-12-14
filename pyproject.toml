@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "haveyoursay-builder"
+version = "0.1.0"
+description = "Build research-ready datasets from the European Commission's Have Your Say portal (initiatives, feedback, attached position papers)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Timo Seidl" }]
+keywords = ["european-commission", "consultations", "have-your-say", "eu", "political-science", "text-as-data"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Sociology",
+]
+dependencies = [
+    "requests>=2.31",
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "pydantic>=2.5",
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+pdf = ["docling>=2.152,<3", "onnxruntime>=1.24.2,<2", "lingua-language-detector>=2.1,<3"]
+ocria = ["liteparse>=2.21,<3"]
+dev = ["pytest>=7.4", "responses>=0.24", "pypdfium2>=4.30", "lingua-language-detector>=2.1,<3", "build>=1.0"]
+
+[project.scripts]
+haveyoursay = "haveyoursay_builder.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/tseidl/haveyoursay-builder"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+haveyoursay_builder = ["example-config.yaml"]

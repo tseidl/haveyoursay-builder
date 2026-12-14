@@ -1,0 +1,46 @@
+# haveyoursay-builder config. Build with:  haveyoursay build config.yaml
+# Find initiatives first with:              haveyoursay search "data act"
+
+metadata:
+  project_name: ""
+  author: ""
+  description: ""
+
+# --- Fixed mode: the initiatives you name -------------------------------------
+# The id is the number in the portal address, e.g.
+# https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13045-Data-Act_en
+# You can also paste the whole address.
+data:
+  mode: fixed
+  initiatives: [12270, 12417, 13045]
+  collect: all                         # all, or a list: [written_feedback] or [questionnaire]
+  max_feedback_per_publication: null   # skip mass campaigns above this size
+
+# --- Descriptive mode: everything matching filters (combined with AND) --------
+# data:
+#   mode: descriptive
+#   topics: [DIGITAL]                  # topic codes as on the portal
+#   act_types: [PROP_REG, PROP_DIR]    # type of act planned
+#   dgs: [CNECT]                       # lead department
+#   published_from: 2019-12-01
+#   published_to: null
+#   title_contains: ["artificial intelligence"]
+#   collect: all
+
+processing:
+  request_delay: 1.0                   # seconds between requests, at least 1
+  requests_per_session: 500            # then a pause; build continues on its own
+  download_attachments: false
+  extract_text: false                  # needs: pip install "haveyoursay-builder[pdf]"
+  ocr: rapidocr                        # text recognition for scans: rapidocr, ocria-nano
+                                       # (pip install "haveyoursay-builder[ocria]"; see its
+                                       # licence in the README) or none
+
+privacy:                               # off by default; switch on to collect more on your own machine
+  person_names: false                  # first names and surnames as published on the portal
+  feedback_without_organisation: false # private citizens and anonymous respondents
+  include_rejected: false              # feedback the Commission rejected (the website shows a notice instead)
+
+output:
+  output_directory: ./output
+  dataset_name: have-your-say

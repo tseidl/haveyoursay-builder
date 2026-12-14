@@ -1,0 +1,23 @@
+{
+  "title": "haveyoursay-builder: research-ready datasets from the European Commission's Have your say portal",
+  "description": "<p>haveyoursay-builder turns the European Commission's Have your say portal into tidy Parquet tables for research: initiatives, the publications at which the public can respond, the feedback organisations and citizens send in (written feedback and questionnaire responses), and the files they attach. It collects politely and resumably, keeps a dataset growing over time, extracts the text of attached files (docling, with text recognition for scans) and translates texts into English with a locally run open model. Personal data is minimised by default: names of persons, citizens' feedback and rejected feedback are left out unless switched on, and e-mail addresses and phone numbers are removed from free text.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Seidl, Timo",
+      "affiliation": "Technical University of Munich",
+      "orcid": "0000-0001-6895-7114"
+    }
+  ],
+  "keywords": [
+    "European Union",
+    "European Commission",
+    "public consultations",
+    "Have your say",
+    "interest groups",
+    "lobbying",
+    "text as data",
+    "political science"
+  ]
+}

@@ -1,0 +1,22 @@
+# The provided dataset: every initiative on the portal, organisations' feedback only.
+# Run from the data folder, after `haveyoursay index`:
+#   cd ~/data/haveyoursay
+#   caffeinate -i haveyoursay build <repository>/configs/full-portal.yaml --yes --data-dir .
+metadata:
+  project_name: "Have your say: organisations' feedback on all initiatives"
+  author: "Timo Seidl"
+  description: "The provided dataset, published on Zenodo."
+
+data:
+  mode: descriptive   # no filters: every initiative in the catalogue
+  collect: all        # written feedback and questionnaire respondents
+
+processing:
+  request_delay: 1.0
+  requests_per_session: 500
+
+# privacy: the defaults (organisations only, no names of persons, no rejected feedback)
+
+output:
+  output_directory: .
+  dataset_name: have-your-say

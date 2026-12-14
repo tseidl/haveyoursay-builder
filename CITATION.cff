@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: >-
+  If you use haveyoursay-builder, please cite it. For reproducibility, cite the
+  Zenodo version DOI of the release you used. If you use the ready-made dataset,
+  cite its Zenodo record as well.
+title: "haveyoursay-builder: research-ready datasets from the European Commission's Have your say portal"
+type: software
+authors:
+  - family-names: Seidl
+    given-names: Timo
+    affiliation: Technical University of Munich
+    orcid: "https://orcid.org/0000-0001-6895-7114"
+repository-code: "https://github.com/tseidl/haveyoursay-builder"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-14
+keywords:
+  - European Union
+  - European Commission
+  - public consultations
+  - Have your say
+  - interest groups
+  - lobbying
+  - text as data
+  - political science
