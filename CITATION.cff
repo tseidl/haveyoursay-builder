@@ -23,7 +23,11 @@ keywords:
   - lobbying
   - text as data
   - political science
+doi: 10.5281/zenodo.25226584
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25226584
+    description: "Software concept DOI (all versions; v0.1.0 is 10.5281/zenodo.25226585)"
   - type: doi
     value: 10.5281/zenodo.25208510
     description: "Concept DOI of the ready-made dataset (all versions; v2026.12 is 10.5281/zenodo.25208511)"

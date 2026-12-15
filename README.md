@@ -1,6 +1,7 @@
 # haveyoursay-builder
 
 [![CI](https://github.com/tseidl/haveyoursay-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/tseidl/haveyoursay-builder/actions/workflows/ci.yml)
+[![Software DOI](https://img.shields.io/badge/software%20DOI-10.5281%2Fzenodo.25226584-blue)](https://doi.org/10.5281/zenodo.25226584)
 [![Dataset DOI](https://img.shields.io/badge/dataset%20DOI-10.5281%2Fzenodo.25208510-blue)](https://doi.org/10.5281/zenodo.25208510)
 
 > Build research-ready datasets from the European Commission's
@@ -417,7 +418,9 @@ If you use the package, please cite it, and the ready-made dataset if you use th
   author  = {Seidl, Timo},
   title   = {haveyoursay-builder: research-ready datasets from the European Commission's Have your say portal},
   year    = {2026},
-  url     = {https://github.com/tseidl/haveyoursay-builder}
+  version = {0.1.0},
+  url     = {https://github.com/tseidl/haveyoursay-builder},
+  doi     = {10.5281/zenodo.25226584}
 }
 ```
 
@@ -434,8 +437,8 @@ The ready-made dataset:
 }
 ```
 
-The Zenodo DOI of the software follows with its first release. For
-reproducibility, cite the version you used. See also [`CITATION.cff`](CITATION.cff).
+The software DOI above is the concept DOI, which always points to the latest release
+(0.1.0 is 10.5281/zenodo.25226585). For reproducibility, cite the version you used. See also [`CITATION.cff`](CITATION.cff).
 
 ## Authors
 
