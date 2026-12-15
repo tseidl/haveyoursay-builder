@@ -1,6 +1,7 @@
 # haveyoursay-builder
 
 [![CI](https://github.com/tseidl/haveyoursay-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/tseidl/haveyoursay-builder/actions/workflows/ci.yml)
+[![Dataset DOI](https://img.shields.io/badge/dataset%20DOI-10.5281%2Fzenodo.25208510-blue)](https://doi.org/10.5281/zenodo.25208510)
 
 > Build research-ready datasets from the European Commission's
 > [Have your say](https://ec.europa.eu/info/law/better-regulation/have-your-say) portal:
@@ -57,8 +58,9 @@ Then start in one of two ways.
 
 ### A. Start from the ready-made dataset (quickest)
 
-1. **Download it.** Get the [ready-made dataset](#the-ready-made-dataset) from Zenodo and unpack
-   it into a folder, for example `~/data/haveyoursay/have-your-say`. It holds organisations'
+1. **Download it.** Get the files of the [ready-made dataset](https://doi.org/10.5281/zenodo.25208510)
+   from Zenodo ("Download all" gives one zip file) and put them into a folder, for example
+   `~/data/haveyoursay/have-your-say`. It holds organisations'
    feedback on every initiative, with the texts of their attached files and English
    translations.
 2. **Keep only what you need (optional).** Write a short config file that says what you want,
@@ -281,8 +283,8 @@ files and English translations of those not in English: the same tables as descr
 built with this package (`configs/full-portal.yaml`) and updated from time to time. How to start
 from it is in the [Quick start](#a-start-from-the-ready-made-dataset-quickest).
 
-- **Where:** on Zenodo (the DOI follows with the first upload). Each update is a new version;
-  the concept DOI always points to the latest. A `download` command that fetches it in one step
+- **Where:** on Zenodo, [doi.org/10.5281/zenodo.25208510](https://doi.org/10.5281/zenodo.25208510). Each update is a new version;
+  this DOI always points to the latest (version 2026.12 is 10.5281/zenodo.25208511). A `download` command that fetches it in one step
   will follow.
 - **What is left out:** names of persons, citizens' feedback and rejected feedback (see
   [Personal data](#personal-data)), and the attached files themselves (51 GB); `haveyoursay
@@ -419,7 +421,20 @@ If you use the package, please cite it, and the ready-made dataset if you use th
 }
 ```
 
-The Zenodo DOIs of the software and the dataset follow with the first release. For
+The ready-made dataset:
+
+```bibtex
+@dataset{seidl_haveyoursay_2026,
+  author    = {Seidl, Timo},
+  title     = {Have your say: organisations' feedback to the European Commission, 2016--2026},
+  year      = {2026},
+  version   = {2026.12},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25208511}
+}
+```
+
+The Zenodo DOI of the software follows with its first release. For
 reproducibility, cite the version you used. See also [`CITATION.cff`](CITATION.cff).
 
 ## Authors
